@@ -1,0 +1,36 @@
+# 运行模式配置
+llm:
+  # 可选: gemini, openai, deepseek, ollama
+  # provider: "gemini" 
+  # model_name: "gemini-2.5-flash"
+  # temperature: 0.3
+  # # 如果是 deepseek，base_url 改为 https://api.deepseek.com
+  # base_url: "https://api.openai.com/v1" 
+  provider: "deepseek"
+  model_name: "deepseek-chat"
+  temperature: 0.3
+  base_url: "https://api.deepseek.com"
+
+embedding:
+  # 可选: gemini, openai, ollama
+  provider: "gemini"
+  model_name: "models/gemini-embedding-001"
+  # 同样支持自定义 base_url
+  base_url: "https://api.openai.com/v1"
+
+# 路径配置
+paths:
+  data_path: "./data"
+  db_path: "./db"
+
+# 检索参数配置
+retrieval:
+  top_k: 5              # 检索几个片段给大模型
+  threshold: 50.0       # 相似度门槛，低于此分数的片段不展示
+  show_sources: 3       # 在详情界面展示几个来源
+
+
+# 网络代理配置
+proxy:
+  http_proxy: "http://127.0.0.1:7890"
+  https_proxy: "http://127.0.0.1:7890"

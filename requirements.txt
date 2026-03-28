@@ -1,0 +1,23 @@
+# Core Framework
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+
+# LangChain Core
+langchain>=0.1.0
+langchain-core>=0.1.0
+
+# Google Gemini Integration
+langchain-google-genai>=1.0.0
+
+# Document Loaders
+langchain-community>=0.0.20
+
+# Text Splitters
+langchain-text-splitters>=0.0.1
+
+# Vector Database
+langchain-chroma>=0.1.0
+chromadb>=0.4.0
+
+# Google Generative AI (standalone, for embeddings and chat)
+google-generativeai>=0.3.0

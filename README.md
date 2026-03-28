@@ -22,14 +22,14 @@
 
 ```
 rag/
-├── main.py           # 主程序 (Streamlit 应用)
+├── main.py            # 主程序 (Streamlit 应用)
 ├── check_models.py    # 模型检查脚本
+├── requirements.txt   # Python 依赖列表
 ├── .env               # 环境变量配置 (API Key 等)
 ├── data/              # 知识库文档目录
 │   ├── *.txt
 │   └── *.md
-├── db/                # 向量数据库 (自动生成，纳入版本控制)
-└── README.md
+└── db/                # 向量数据库 (自动生成，不纳入版本控制)
 ```
 
 ## 快速开始
@@ -37,7 +37,7 @@ rag/
 ### 1. 安装依赖
 
 ```bash
-pip install streamlit langchain-google-genai langchain-community langchain-chroma python-dotenv
+pip install -r requirements.txt
 ```
 
 ### 2. 配置环境变量
@@ -75,6 +75,6 @@ streamlit run main.py
 
 ## 注意事项
 
-- `db/` 目录由程序自动生成，包含向量索引数据
+- `db/` 目录由程序自动生成，包含向量索引数据，不纳入版本控制
 - 建议关联度阈值设为 60%，低于此值的匹配结果不会显示
 - 文档切分大小为 500 字符，Overlap 为 50 字符
